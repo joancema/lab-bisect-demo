@@ -1,5 +1,5 @@
 // Calculadora Simple
-// Versión 1.0
+// Versión 1.1
 
 function add(a, b) {
     return a + b;
@@ -7,6 +7,10 @@ function add(a, b) {
 
 function subtract(a, b) {
     return a - b;
+}
+
+function multiply(a, b) {
+    return a * b;
 }
 
 // Test básico
