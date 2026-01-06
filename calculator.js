@@ -1,5 +1,7 @@
-// Calculadora Simple
-// Versión 1.2
+// ================================
+// Calculadora Simple - v1.2
+// Autor: Equipo de Desarrollo
+// ================================
 
 function add(a, b) {
     return a + b;
