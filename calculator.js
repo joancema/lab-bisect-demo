@@ -1,7 +1,11 @@
 // ================================
-// Calculadora Simple - v1.2
+// Calculadora Simple - v1.3
 // Autor: Equipo de Desarrollo
 // ================================
+
+function validateNumbers(a, b) {
+    return typeof a === 'number' && typeof b === 'number';
+}
 
 function add(a, b) {
     return a + b;
