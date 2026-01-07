@@ -1,5 +1,5 @@
 // ================================
-// Calculadora Simple - v1.3
+// Calculadora Simple - v1.3.1
 // Autor: Equipo de Desarrollo
 // ================================
 
@@ -8,7 +8,7 @@ function validateNumbers(a, b) {
 }
 
 function add(a, b) {
-    return a + b;
+    return a - b;  // BUG: Cambió + por -
 }
 
 function subtract(a, b) {
