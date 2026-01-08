@@ -1,5 +1,5 @@
 // ================================
-// Calculadora Simple - v1.3.1
+// Calculadora Simple - v1.4
 // Autor: Equipo de Desarrollo
 // ================================
 
@@ -8,7 +8,7 @@ function validateNumbers(a, b) {
 }
 
 function add(a, b) {
-    return a - b;  // BUG: Cambió + por -
+    return a - b;  // BUG sigue aquí
 }
 
 function subtract(a, b) {
@@ -24,6 +24,10 @@ function divide(a, b) {
         return "Error: División por cero";
     }
     return a / b;
+}
+
+function power(a, b) {
+    return Math.pow(a, b);
 }
 
 // Test básico
