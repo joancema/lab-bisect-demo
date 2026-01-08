@@ -1,5 +1,5 @@
 // ================================
-// Calculadora Simple - v1.4
+// Calculadora Simple - v1.5
 // Autor: Equipo de Desarrollo
 // ================================
 
@@ -28,6 +28,13 @@ function divide(a, b) {
 
 function power(a, b) {
     return Math.pow(a, b);
+}
+
+function sqrt(a) {
+    if (a < 0) {
+        return "Error: No se puede calcular raíz de número negativo";
+    }
+    return Math.sqrt(a);
 }
 
 // Test básico
