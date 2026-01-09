@@ -1,5 +1,5 @@
 // ================================
-// Calculadora Simple - v1.6
+// Calculadora Simple - v1.6.1
 // Autor: Equipo de Desarrollo
 // ================================
 
@@ -41,7 +41,10 @@ function modulo(a, b) {
     return a % b;
 }
 
-// Test básico
-console.log("Calculadora Simple");
-console.log("==================");
+// Test básico con formato mejorado
+console.log("");
+console.log("╔══════════════════════════╗");
+console.log("║   Calculadora Simple     ║");
+console.log("╚══════════════════════════╝");
+console.log("");
 console.log("5 + 3 = " + add(5, 3));
