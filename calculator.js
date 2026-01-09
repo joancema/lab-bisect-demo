@@ -1,5 +1,5 @@
 // ================================
-// Calculadora Simple - v1.6.1
+// Calculadora Simple - v1.7
 // Autor: Equipo de Desarrollo
 // ================================
 
@@ -39,6 +39,10 @@ function sqrt(a) {
 
 function modulo(a, b) {
     return a % b;
+}
+
+function abs(a) {
+    return Math.abs(a);
 }
 
 // Test básico con formato mejorado
