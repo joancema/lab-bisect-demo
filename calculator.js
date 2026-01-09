@@ -1,5 +1,5 @@
 // ================================
-// Calculadora Simple - v1.5
+// Calculadora Simple - v1.6
 // Autor: Equipo de Desarrollo
 // ================================
 
@@ -35,6 +35,10 @@ function sqrt(a) {
         return "Error: No se puede calcular raíz de número negativo";
     }
     return Math.sqrt(a);
+}
+
+function modulo(a, b) {
+    return a % b;
 }
 
 // Test básico
