@@ -1,6 +1,7 @@
 // ================================
-// Calculadora Simple - v1.7
+// Calculadora Simple - v2.0
 // Autor: Equipo de Desarrollo
+// Fecha: Enero 2026
 // ================================
 
 function validateNumbers(a, b) {
@@ -8,7 +9,7 @@ function validateNumbers(a, b) {
 }
 
 function add(a, b) {
-    return a - b;  // BUG sigue aquí
+    return a - b;  // BUG sigue aquí - será encontrado con bisect
 }
 
 function subtract(a, b) {
@@ -45,10 +46,17 @@ function abs(a) {
     return Math.abs(a);
 }
 
+function factorial(n) {
+    if (n < 0) return "Error: No existe factorial de negativos";
+    if (n === 0 || n === 1) return 1;
+    return n * factorial(n - 1);
+}
+
 // Test básico con formato mejorado
 console.log("");
 console.log("╔══════════════════════════╗");
 console.log("║   Calculadora Simple     ║");
+console.log("║        v2.0              ║");
 console.log("╚══════════════════════════╝");
 console.log("");
 console.log("5 + 3 = " + add(5, 3));
